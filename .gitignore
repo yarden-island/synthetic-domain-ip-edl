@@ -1,0 +1,5 @@
+_site/
+edl.txt
+__pycache__/
+*.pyc
+.venv/
